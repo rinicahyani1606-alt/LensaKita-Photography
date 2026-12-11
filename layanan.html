@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan | LensaKita Photography</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">L</span>
+            <span>LensaKita<span class="brand-small">PHOTOGRAPHY STUDIO</span></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Buka menu">☰</button>
+
+        <div class="nav-links">
+            <a href="index.html">Beranda</a>
+            <a class="active" href="layanan.html">Layanan</a>
+            <a href="booking.html">Booking</a>
+            <a href="pesanan.html">Pesanan</a>
+            <a class="nav-cta" href="booking.html">Pesan Sekarang <span>↗</span></a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <div class="container">
+            <p class="eyebrow light">OUR PHOTOGRAPHY SERVICES</p>
+            <h1>Ruang untuk setiap<br><em>cerita dan momen.</em></h1>
+            <p>Pilih layanan yang paling sesuai dengan cerita yang ingin kamu abadikan.</p>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PAKET FOTOGRAFI</p>
+                    <h2 class="section-title">Pilih paket <em>favoritmu.</em></h2>
+                </div>
+                <p class="muted">Harga paket dalam Rupiah (IDR).</p>
+            </div>
+
+            <div class="filter-row">
+                <button class="filter-btn selected" data-filter="Semua">Semua</button>
+                <button class="filter-btn" data-filter="Personal">Personal</button>
+                <button class="filter-btn" data-filter="Couple">Couple</button>
+                <button class="filter-btn" data-filter="Event">Event</button>
+            </div>
+
+            <div class="package-grid" id="packageGrid">
+
+                <!-- PAKET PREWEDDING -->
+                <article class="package-card" data-category="Couple">
+                    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=85" alt="Sesi foto pasangan">
+
+                    <div class="package-body">
+                        <span class="package-type">COUPLE SESSION</span>
+                        <h3>Prewedding</h3>
+                        <p>Sesi foto romantis untuk mengabadikan kisah sebelum pernikahan.</p>
+
+                        <div class="price">Rp1.500.000 <small>/ sesi</small></div>
+
+                        <ul>
+                            <li>2 jam sesi pemotretan</li>
+                            <li>2 lokasi pilihan</li>
+                            <li>20 foto edit high-resolution</li>
+                        </ul>
+
+                        <a class="btn btn-dark full-btn" href="booking.html?layanan=Prewedding">Pilih Paket</a>
+                    </div>
+                </article>
+
+                <!-- PAKET WEDDING -->
+                <article class="package-card featured-package" data-category="Event">
+                    <span class="popular-tag">PALING DIMINATI</span>
+
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Fotografi pernikahan">
+
+                    <div class="package-body">
+                        <span class="package-type">SPECIAL EVENT</span>
+                        <h3>Wedding</h3>
+                        <p>Dokumentasi lengkap untuk momen istimewa bersama orang tersayang.</p>
+
+                        <div class="price">Rp3.500.000 <small>/ acara</small></div>
+
+                        <ul>
+                            <li>6 jam dokumentasi</li>
+                            <li>1 fotografer profesional</li>
+                            <li>100 foto edit high-resolution</li>
+                        </ul>
+
+                        <a class="btn btn-dark full-btn" href="booking.html?layanan=Wedding">Pilih Paket</a>
+                    </div>
+                </article>
+
+                <!-- PAKET WISUDA -->
+                <article class="package-card" data-category="Personal">
+                    <img src="https://images.unsplash.com/photo-1627556704302-624286467c65?auto=format&fit=crop&w=800&q=85" alt="Foto wisuda">
+
+                    <div class="package-body">
+                        <span class="package-type">MILESTONE</span>
+                        <h3>Wisuda</h3>
+                        <p>Rayakan hasil perjuanganmu dengan potret kelulusan yang berkesan.</p>
+
+                        <div class="price">Rp500.000 <small>/ sesi</small></div>
+
+                        <ul>
+                            <li>1 jam sesi pemotretan</li>
+                            <li>1 lokasi pemotretan</li>
+                            <li>15 foto edit high-resolution</li>
+                        </ul>
+
+                        <a class="btn btn-dark full-btn" href="booking.html?layanan=Wisuda">Pilih Paket</a>
+                    </div>
+                </article>
+
+                <!-- PAKET PERSONAL PHOTOSHOOT -->
+                <article class="package-card" data-category="Personal">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85" alt="Potret personal">
+
+                    <div class="package-body">
+                        <span class="package-type">INDIVIDUAL</span>
+                        <h3>Personal Photoshoot</h3>
+                        <p>Potret personal untuk kebutuhan profesional maupun koleksi pribadi.</p>
+
+                        <div class="price">Rp400.000 <small>/ sesi</small></div>
+
+                        <ul>
+                            <li>1 jam sesi pemotretan</li>
+                            <li>Studio atau outdoor</li>
+                            <li>10 foto edit high-resolution</li>
+                        </ul>
+
+                        <a class="btn btn-dark full-btn" href="booking.html?layanan=Personal%20Photoshoot">Pilih Paket</a>
+                    </div>
+                </article>
+
+                <!-- PAKET FAMILY -->
+                <article class="package-card" data-category="Personal">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85" alt="Foto keluarga">
+
+                    <div class="package-body">
+                        <span class="package-type">FAMILY MOMENT</span>
+                        <h3>Family Session</h3>
+                        <p>Abadikan kebersamaan keluarga dalam suasana hangat dan natural.</p>
+
+                        <div class="price">Rp750.000 <small>/ sesi</small></div>
+
+                        <ul>
+                            <li>1,5 jam sesi pemotretan</li>
+                            <li>Maksimal 5 orang</li>
+                            <li>20 foto edit high-resolution</li>
+                        </ul>
+
+                        <a class="btn btn-dark full-btn" href="booking.html?layanan=Family%20Session">Pilih Paket</a>
+                    </div>
+                </article>
+
+                <!-- PAKET EVENT -->
+                <article class="package-card" data-category="Event">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=85" alt="Dokumentasi acara">
+
+                    <div class="package-body">
+                        <span class="package-type">EVENT DOCUMENTATION</span>
+                        <h3>Event</h3>
+                        <p>Dokumentasi acara komunitas, ulang tahun, dan kegiatan spesial.</p>
+
+                        <div class="price">Rp1.200.000 <small>/ acara</small></div>
+
+                        <ul>
+                            <li>3 jam dokumentasi</li>
+                            <li>1 fotografer</li>
+                            <li>40 foto edit high-resolution</li>
+                        </ul>
+
+                        <a class="btn btn-dark full-btn" href="booking.html?layanan=Event">Pilih Paket</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-row">
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">L</span>
+            <span>LensaKita<span class="brand-small">PHOTOGRAPHY STUDIO</span></span>
+        </a>
+
+        <p>© 2026 LensaKita Photography Studio. Project UAS Pemrograman Web 1.</p>
+
+        <div>
+            <a href="index.html">Beranda</a>
+            <a href="booking.html">Booking</a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
